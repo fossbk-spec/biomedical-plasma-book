@@ -8,19 +8,39 @@ import { fileURLToPath } from 'url'
 // into docs/<book>/chapters.json; the sidebar is built from it, never by hand.
 const docsDir = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 
+// Sidebar labels are plain text: turn simple TeX like $\text{H}_2\text{O}_2$ into H₂O₂.
+const SUB: Record<string, string> = { '0': '₀', '1': '₁', '2': '₂', '3': '₃', '4': '₄', '5': '₅', '6': '₆', '7': '₇', '8': '₈', '9': '₉', x: 'ₓ' }
+const SUP: Record<string, string> = { '-': '⁻', '+': '⁺' }
+function plainLabel(s: string): string {
+  return s.replace(/\$([^$]*)\$/g, (_m, tex: string) => tex
+    .replace(/\\text\{([^}]*)\}/g, '$1')
+    .replace(/\\cdot\s*/g, '·')
+    .replace(/_\{?([0-9x]+)\}?/g, (_n, d: string) => [...d].map((c) => SUB[c] ?? c).join(''))
+    .replace(/\^\{?([-+])\}?/g, (_n, c: string) => SUP[c] ?? c)
+    .replace(/[{}\\]/g, ''))
+}
+
 function bookSidebar(book: string, label: string) {
   const file = path.join(docsDir, book, 'chapters.json')
-  const chapters = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : []
-  return [{
+  const data = fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : {}
+  const parts: any[] = Array.isArray(data.parts) ? data.parts : []
+  const head = {
     text: label,
     items: [
       { text: 'Giới thiệu cuốn sách', link: `/${book}/` },
-      ...chapters.map((c: any) => ({
-        text: c.preview ? `${c.title} (bản thảo)` : c.title,
-        link: `/${book}/${String(c.file).replace(/\.md$/, '')}`
-      }))
+      { text: 'Mục lục', link: `/${book}/muc-luc` }
     ]
-  }]
+  }
+  // One collapsible group per Part; chapters not yet published have no link.
+  const groups = parts.map((part) => ({
+    text: part.title,
+    collapsed: !part.chapters.some((c: any) => c.file),
+    items: part.chapters.map((c: any) => c.file
+      ? { text: c.preview ? `${c.number}. ${plainLabel(c.title)} · bản thảo` : `${c.number}. ${plainLabel(c.title)}`,
+          link: `/${book}/${String(c.file).replace(/^.*\//, '').replace(/\.md$/, '')}` }
+      : { text: `${c.number}. ${plainLabel(c.title)} · sắp có` })
+  }))
+  return [head, ...groups]
 }
 
 export default defineConfig({

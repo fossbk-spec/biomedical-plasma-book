@@ -1,26 +1,211 @@
-[
-  {
-    "id": "cap01",
-    "file": "cap/ch01.md",
-    "title": "Chương 1. Plasma trong kỹ thuật y sinh: bức tranh tổng quan, phân loại ứng dụng và ranh giới kỹ thuật–lâm sàng",
-    "status": "revised",
-    "version": "v0.4-draft",
-    "preview": true
-  },
-  {
-    "id": "cap02",
-    "file": "cap/ch02.md",
-    "title": "Chương 2. Plasma nhiệt, plasma lạnh và plasma không cân bằng: thang nhiệt độ, mức ion hóa và điều kiện áp suất khí quyển",
-    "status": "revised",
-    "version": "v0.4-draft",
-    "preview": true
-  },
-  {
-    "id": "cap03",
-    "file": "cap/ch03.md",
-    "title": "Chương 3. Vật lý phóng điện khí quyển: ion hóa, động học electron, lớp sheath, streamer/filament và truyền năng lượng",
-    "status": "revised",
-    "version": "v0.4-draft",
-    "preview": true
-  }
-]
+{
+  "chapters": [
+    {
+      "id": "cap01",
+      "file": "cap/ch01.md",
+      "title": "Chương 1. Plasma trong kỹ thuật y sinh: bức tranh tổng quan, phân loại ứng dụng và ranh giới kỹ thuật–lâm sàng",
+      "status": "revised",
+      "version": "v0.4-draft",
+      "preview": true
+    },
+    {
+      "id": "cap02",
+      "file": "cap/ch02.md",
+      "title": "Chương 2. Plasma nhiệt, plasma lạnh và plasma không cân bằng: thang nhiệt độ, mức ion hóa và điều kiện áp suất khí quyển",
+      "status": "revised",
+      "version": "v0.4-draft",
+      "preview": true
+    },
+    {
+      "id": "cap03",
+      "file": "cap/ch03.md",
+      "title": "Chương 3. Vật lý phóng điện khí quyển: ion hóa, động học electron, lớp sheath, streamer/filament và truyền năng lượng",
+      "status": "revised",
+      "version": "v0.4-draft",
+      "preview": true
+    }
+  ],
+  "parts": [
+    {
+      "title": "Phần I — Nền tảng Vật lý và Hóa học Plasma Lạnh Khí Quyển",
+      "chapters": [
+        {
+          "number": "1",
+          "title": "Plasma trong kỹ thuật y sinh: bức tranh tổng quan, phân loại ứng dụng và ranh giới kỹ thuật–lâm sàng",
+          "file": "cap/ch01.md",
+          "preview": true
+        },
+        {
+          "number": "2",
+          "title": "Plasma nhiệt, plasma lạnh và plasma không cân bằng: thang nhiệt độ, mức ion hóa và điều kiện áp suất khí quyển",
+          "file": "cap/ch02.md",
+          "preview": true
+        },
+        {
+          "number": "3",
+          "title": "Vật lý phóng điện khí quyển: ion hóa, động học electron, lớp sheath, streamer/filament và truyền năng lượng",
+          "file": "cap/ch03.md",
+          "preview": true
+        },
+        {
+          "number": "4",
+          "title": "Hóa học pha khí và tác nhân hoạt tính: ROS, RNS, $\\text{O}_3$, $\\text{NO}_x$, bức xạ UV/VUV và trường điện từ cục bộ",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần II — Nguồn Plasma và Thiết bị",
+      "chapters": [
+        {
+          "number": "5",
+          "title": "Kiến trúc nguồn plasma và phóng điện rào cản điện môi (DBD): khung phân loại nguồn (kiến trúc → tần số → waveform → khí → hình học phân phối), cấu hình thể tích, bề mặt, trượt và FE-DBD",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "6",
+          "title": "Plasma jet và atmospheric-pressure plasma jet (APPJ): dòng khí mang, cơ chế phun tia và đầu vòi (nozzle)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "7",
+          "title": "Các kiến trúc phóng điện khác (corona, glow, microwave) và các chế độ kích thích (RF, xung): đặc trưng vận hành và phạm vi ứng dụng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "8",
+          "title": "Điện tử công suất cao áp: tạo cao áp, định dạng xung/waveform, phối hợp trở kháng và điều khiển công suất",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "9",
+          "title": "Thiết kế cơ khí–vật liệu: điện cực, lớp điện môi (gốm, thạch anh, polymer), khí công tác và quản lý nhiệt (thermal management)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "10",
+          "title": "Thiết bị cầm tay và \"plasma gun\": **bảng phân biệt** tên thương mại → cấu hình vật lý → nguồn plasma → khí → dạng tiếp xúc → claim của nhà sản xuất (không mặc định mọi plasma gun là APPJ hoặc DBD); cảm biến, giám sát và điều khiển phản hồi; bức tranh patent thiết bị",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần III — Chẩn đoán và Xác định Liều (Plasma Dosimetry)",
+      "chapters": [
+        {
+          "number": "11",
+          "title": "Đo đặc tuyến V–I, công suất tiêu thụ, công suất phóng điện và hiệu suất năng lượng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "12",
+          "title": "Đo thông số môi trường và tác nhân: nhiệt độ khí/bề mặt, bức xạ UV, $\\text{O}_3$, $\\text{NO}_x$ và RONS pha khí",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "13",
+          "title": "Chẩn đoán quang phổ và trường: Optical Emission Spectroscopy (OES), chẩn đoán quang học và đo vi điện trường/nhiệt ảnh",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "14",
+          "title": "Khái niệm plasma dose và quan hệ dose–response: thông số vật lý–hóa học, khung định lượng liều và giới hạn chuẩn hóa",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "15",
+          "title": "Độ lặp lại (repeatability), độ ổn định dài hạn, sai số đo, hiệu chuẩn và chuẩn đo lường (như DIN SPEC 91315 2025-07)",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần IV — Tương tác Sinh học",
+      "chapters": [
+        {
+          "number": "16",
+          "title": "Tương tác plasma–bề mặt: biến tính năng lượng bề mặt, thấm ướt, khắc/làm sạch và tương tác với lớp sừng/vật liệu",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "17",
+          "title": "Tương tác plasma–tế bào: truyền tín hiệu oxy hóa khử, thấm màng tế bào, chu trình tế bào và cơ chế chết tế bào",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "18",
+          "title": "Tương tác plasma–mô: thấm sâu của tác nhân, vi tuần hoàn, đáp ứng miễn dịch tại chỗ và tương tác đa lớp mô",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "19",
+          "title": "Tác động lên vi sinh vật: vi khuẩn Gram dương/Gram âm, vi khuẩn đa kháng, nấm, bào tử, virus và cấu trúc biofilm",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "20",
+          "title": "Độc tính, ngưỡng an toàn và vùng chuyển tiếp nhiệt: giới hạn liều, tổn thương do nhiệt/UV/RONS dư và đánh giá an toàn sinh học",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần V — Ứng dụng và Chuyển giao",
+      "chapters": [
+        {
+          "number": "21",
+          "title": "Vết thương, bỏng và lành thương: vết thương cấp tính, vết thương mạn tính/loét tì đè/loét bàn chân tiểu đường và bằng chứng thử nghiệm",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "22",
+          "title": "Da liễu và thẩm mỹ: mụn trứng cá, viêm da, bệnh da sắc tố/nhiễm nấm, tăng thẩm thấu hoạt chất và trẻ hóa da",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "23",
+          "title": "Sát khuẩn bề mặt và xử lý dụng cụ ở áp suất khí quyển: khử nhiễm bề mặt nhạy nhiệt, bao bì/dụng cụ y tế; so sánh với tiệt trùng chuẩn, **tách riêng** hệ plasma áp suất thấp (buồng H₂O₂/plasma)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "24",
+          "title": "Plasma trong phẫu thuật và cầm máu: mở đầu bằng bảng phân biệt plasma nhiệt / gần nhiệt / không nhiệt; đông máu, bóc tách mô và tích hợp dụng cụ phẫu thuật",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "25",
+          "title": "Plasma cho không khí và môi trường trong nhà: khử khuẩn không khí, xử lý VOC/mùi, thu giữ bụi và kiểm soát phát thải $\\text{O}_3$/$\\text{NO}_x$",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "26",
+          "title": "Kiểm định, quản lý rủi ro và quy định thiết bị: đánh giá hiệu năng/an toàn, quản lý rủi ro vòng đời, tiêu chuẩn IEC/ISO/FDA/MDR, **khung pháp lý Việt Nam về trang thiết bị y tế** (văn bản cụ thể ghi sau khi tra bản gốc) và chuyển giao",
+          "file": null,
+          "preview": false
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,9 @@
-# Plasma-Activated Liquids (PAL)
+# Cuốn PAL
 
-Cuốn PAL đang được biên soạn. Các chương sẽ được công bố tại đây khi hoàn thành phản biện.
+Mục lục và trạng thái xuất bản của cuốn sách.
 
-Xem [cuốn CAP](/cap/) để đọc các chương đã công bố.
+[Xem mục lục đầy đủ](muc-luc)
+
+## Chương đã công bố
+
+Chưa có chương nào được công bố.

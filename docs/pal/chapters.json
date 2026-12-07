@@ -1,0 +1,186 @@
+{
+  "chapters": [],
+  "parts": [
+    {
+      "title": "Phần I — Nền tảng Plasma–Liquid",
+      "chapters": [
+        {
+          "number": "1",
+          "title": "Tổng quan về PAL, PAW và xử lý nước bằng plasma: phân biệt ba khái niệm (direct plasma water treatment / PAW / PAL as process reagent), phân loại dung dịch (PAW, PAS, buffer, môi trường nuôi cấy, hydrogel/polymer) và ranh giới plasma–lỏng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "2",
+          "title": "Truyền khối và truyền năng lượng qua bề mặt khí–lỏng: lớp sheath/bề mặt phân cách, hòa tan khí hoạt tính, khuếch tán và đối lưu",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "3",
+          "title": "Vai trò của nền dung dịch: pH, thế oxy hóa khử (ORP), độ dẫn điện, oxy hòa tan, hệ đệm và thành phần ion ban đầu",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "4",
+          "title": "Hóa học pha lỏng và chất trung gian hoạt tính: $\\text{H}_2\\text{O}_2$, $\\text{O}_3$, $\\text{NO}_2^-$, $\\text{NO}_3^-$, $\\cdot\\text{OH}$, peroxynitrit và chuỗi phản ứng đặc trưng",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần II — Tạo và Đặc tính PAL",
+      "chapters": [
+        {
+          "number": "5",
+          "title": "Phương pháp tạo PAW và PAL: phóng điện trên mặt thoáng, phóng điện trong chất lỏng, sục khí hoạt hóa và hệ thống tuần hoàn/liên tục",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "6",
+          "title": "Ảnh hưởng của thông số vận hành: cấu hình nguồn plasma, khí cấp, công suất/xung, khoảng cách khe hở, thể tích và thời gian xử lý",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "7",
+          "title": "Đo các thông số lý–hóa cơ bản của dung dịch: pH, ORP, độ dẫn điện (conductivity), nhiệt độ và oxy hòa tan (DO)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "8",
+          "title": "Định lượng RONS và chất oxy hóa trong chất lỏng: đo $\\text{H}_2\\text{O}_2$, $\\text{NO}_2^-$, $\\text{NO}_3^-$, $\\text{O}_3$ hòa tan; **giới hạn đo** (trực tiếp/gián tiếp, độ đặc hiệu probe/trap, chất trung gian sống ngắn, sai số nền dung dịch, sản phẩm thứ cấp, giới hạn suy luận sang cơ chế sinh học)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "9",
+          "title": "Tạp chất, sản phẩm phụ và tương tác với chất hữu cơ: axit hóa mạnh, biến đổi nitrit/nitrat, tương tác với protein/đường/chất hữu cơ và sản phẩm phụ không mong muốn",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "10",
+          "title": "Độ ổn định, thời gian tồn tại và shelf-life: phân rã theo thời gian, ảnh hưởng của ánh sáng, nhiệt độ, vật liệu chứa và điều kiện bảo quản",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần III — Cơ chế Sinh học",
+      "chapters": [
+        {
+          "number": "11",
+          "title": "Tương tác của PAL với màng và cấu trúc tế bào vi sinh vật: peroxy hóa lipid, rò rỉ nội bào, mất cân bằng pH/oxy hóa và bất hoạt vi sinh vật",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "12",
+          "title": "Tác động của PAL lên biofilm, bào tử, nấm và virus: khả năng xuyên thấm màng nhầy biofilm, cơ chế bất hoạt từng nhóm tác nhân và giới hạn hiệu lực",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "13",
+          "title": "Tương tác của PAL với tế bào động vật và mô: khả năng sống sót tế bào, tăng sinh, di cư tế bào và đáp ứng mô khi tiếp xúc trực tiếp",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "14",
+          "title": "Stress oxy hóa, truyền tín hiệu và độc tính tế bào: con đường tín hiệu nội bào, apoptosis/necrosis, ngưỡng gây độc và khác biệt giữa các loại tế bào",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "15",
+          "title": "Quan hệ giữa thành phần hóa học, liều và đáp ứng sinh học: tách vai trò của pH thấp, $\\text{H}_2\\text{O}_2$ và RNS; thiết kế thực nghiệm đối chứng mô phỏng hóa học; **giới hạn suy luận từ nồng độ RONS sang cơ chế**",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần IV — Ứng dụng",
+      "chapters": [
+        {
+          "number": "16",
+          "title": "PAW trong khử khuẩn bề mặt cứng và xử lý dụng cụ: endpoint, bằng chứng và rủi ro riêng cho từng nhóm; đánh giá hiệu quả diệt khuẩn thực tế. **Không** bao gồm tiếp xúc da lành và vết thương (xem ch.17–18)",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "17",
+          "title": "PAL trong vết thương và lành thương: rửa vết thương, kiểm soát tải lượng khuẩn tại chỗ, hỗ trợ quá trình lành thương và mức độ bằng chứng tiền lâm sàng/lâm sàng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "18",
+          "title": "PAL trong da liễu và vật liệu y sinh: tiếp xúc da lành (tầng claim riêng), tương thích vật liệu y sinh và biến tính bề mặt sinh học",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "19",
+          "title": "Xử lý nước, nước uống và nước thải: phân biệt ba loại (direct plasma water treatment / PAW / PAL as process reagent) và phạm vi từng loại; khử trùng vi sinh, phân hủy vi chất ô nhiễm, hiệu suất năng lượng, bài toán quy mô lưu lượng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "20",
+          "title": "PAL trong thực phẩm, bề mặt tiếp xúc thực phẩm và chuỗi lạnh: giảm vi sinh, ảnh hưởng cảm quan/dinh dưỡng và an toàn dư lượng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "21",
+          "title": "PAL phối hợp với hydrogel, scaffold và hệ dẫn thuốc (drug delivery): tích hợp chất lỏng hoạt hóa vào gel/vật liệu mang, giải phóng có kiểm soát",
+          "file": null,
+          "preview": false
+        }
+      ]
+    },
+    {
+      "title": "Phần V — Kiểm định và Chuyển giao",
+      "chapters": [
+        {
+          "number": "22",
+          "title": "Thiết kế thí nghiệm và phân tích dose–response cho PAL: kiểm soát biến gây nhiễu, lặp lại liên mẻ, thống kê dữ liệu và chuẩn hóa báo cáo thí nghiệm",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "23",
+          "title": "Kiểm soát chất lượng và tính đồng nhất giữa các mẻ (batch-to-batch consistency): thông số kiểm soát quá trình (IPC), tiêu chí đạt/không đạt và hồ sơ mẻ",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "24",
+          "title": "Đánh giá độc tính, tồn dư và sản phẩm phụ: độc tính tế bào/di truyền/toàn thân, kiểm soát nitrit/nitrat/sản phẩm oxy hóa và giới hạn an toàn theo mục đích dùng",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "25",
+          "title": "Đóng gói, bảo quản và vận chuyển: lựa chọn bao bì tương thích, duy trì hoạt tính trong chuỗi cung ứng, ghi nhãn và hạn dùng thực tế",
+          "file": null,
+          "preview": false
+        },
+        {
+          "number": "26",
+          "title": "Kiểm định, khoa học pháp lý (regulatory science) và chuyển giao sản phẩm: tiêu chuẩn chất lượng/nước/y sinh, quản lý rủi ro, hồ sơ đăng ký, **khung pháp lý Việt Nam** (văn bản cụ thể ghi sau khi tra bản gốc) và lộ trình thương mại hóa",
+          "file": null,
+          "preview": false
+        }
+      ]
+    }
+  ]
+}
