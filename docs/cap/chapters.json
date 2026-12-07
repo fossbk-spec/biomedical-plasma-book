@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cap01",
+    "file": "cap/ch01.md",
+    "title": "Chương 1. Plasma trong kỹ thuật y sinh: bức tranh tổng quan, phân loại ứng dụng và ranh giới kỹ thuật–lâm sàng",
+    "status": "revised",
+    "version": "v0.4-draft",
+    "preview": true
+  },
+  {
+    "id": "cap02",
+    "file": "cap/ch02.md",
+    "title": "Chương 2. Plasma nhiệt, plasma lạnh và plasma không cân bằng: thang nhiệt độ, mức ion hóa và điều kiện áp suất khí quyển",
+    "status": "revised",
+    "version": "v0.4-draft",
+    "preview": true
+  },
+  {
+    "id": "cap03",
+    "file": "cap/ch03.md",
+    "title": "Chương 3. Vật lý phóng điện khí quyển: ion hóa, động học electron, lớp sheath, streamer/filament và truyền năng lượng",
+    "status": "revised",
+    "version": "v0.4-draft",
+    "preview": true
+  }
+]

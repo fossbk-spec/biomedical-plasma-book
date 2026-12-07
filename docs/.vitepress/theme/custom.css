@@ -1,0 +1,17 @@
+/* Editorial flags kept visible in draft chapters. */
+.flag {
+  background: #fff2a8;
+  border: 1px solid #d6b656;
+  border-radius: 4px;
+  padding: 0 4px;
+  color: #5c4300;
+  font-size: 0.9em;
+  font-weight: 600;
+}
+.dark .flag {
+  background: #4a3d00;
+  border-color: #8a7420;
+  color: #ffe58a;
+}
+/* Long formulas and wide tables scroll inside their own box. */
+mjx-container[display="true"] { overflow-x: auto; overflow-y: hidden; }
