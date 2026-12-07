@@ -1,6 +1,6 @@
 # Về dự án
 
-**Biomedical Plasma Engineering** là bộ sách tham khảo hai cuốn về plasma trong kỹ thuật y sinh: *Cold Atmospheric Plasma* (CAP) và *Plasma-Activated Liquids* (PAL). Chủ biên: TS. Hoàng Quang Huy.
+**Biomedical Plasma Engineering** là bộ sách tham khảo hai cuốn về plasma trong kỹ thuật y sinh: *Cold Atmospheric Plasma* (CAP) và *Plasma-Activated Liquids* (PAL). Tác giả: Hoàng Quang Huy và các tác giả.
 
 ## Sách sống
 
